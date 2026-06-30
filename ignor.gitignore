@@ -1,0 +1,19 @@
+# Maven
+target/
+
+# TestNG
+test-output/
+
+# Reports
+Execution-Reports/
+
+# Screenshots
+Screenshots/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Logs
+*.log
